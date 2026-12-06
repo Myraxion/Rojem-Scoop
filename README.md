@@ -41,6 +41,7 @@ scoop install rojem/<manifest>
 | [agent-purge](https://github.com/ZiChuanLan/agent-purge)     | agent-purge                  | 本地提示词与人设编排控制台，为 Codex、Claude Code、OpenCode 等多个 coding agent 提供统一的人设管理与切换入口 | ✔       |
 | [Ahk2Exe](https://github.com/AutoHotkey/Ahk2Exe/releases)    | ahk2exe                      | 官方的 [AutoHotkey](https://www.autohotkey.com/) 脚本编译器  | 🈚️       |
 | [Apollo Profile Manager](https://github.com/ClassicOldSong/ApolloProfileManager) | apollo-profile-manager       | 管理和自动交换 [Apollo](https://github.com/ClassicOldSong/Apollo)不同客户端之间的游戏配置文件、存档文件、模组集和其他用户数据的工具 | ✔       |
+| [apprise-go](https://github.com/unraid/apprise-go)           | apprise-go                   | Apprise 的 Go 语言移植版，单文件命令行推送通知工具，支持 100+ 通知服务                 | ✔       |
 | [AstraGram](https://github.com/Kindness-Kismet/AstraGram-Desktop) | astragram                    | 基于 Telegram Desktop / AyuGram 的增强客户端，支持卡片式现代 UI 与自定义设置       | ✔       |
 | [AutoHotkey_H](https://github.com/thqby/AutoHotkey_H)        | autohotkey-h                 | 一个具有多线程等附加功能的[AHK V2](https://www.autohotkey.com/v2/)分支 | 🈚️       |
 | [AutoHotkey v1](https://www.autohotkey.com)                  | autohotkey1                  | [AHK v1](https://www.autohotkey.com/download/1.1/)版，与`main`中的AHK共存 | 🈚️       |
