@@ -128,6 +128,7 @@ scoop install rojem/<manifest>
 | [OpenCLIApp](https://opencli.info/)                          | opencli-app                  | OpenCLI 桌面配套与系统托盘应用，内置运行环境、Browser Bridge 诊断与登录保活功能          | ❌       |
 | [OpenLogi](https://github.com/AprilNEA/OpenLogi)             | openlogi                     | 基于 Rust 的原生本地罗技 (Logitech Options+) 替代工具，支持 HID++ 按键重映射、DPI 与 SmartShift 设置 | 🈚️       |
 | [pdfannots2json](https://github.com/mgmeyers/pdfannots2json) | pdfannots2json               | 从 PDF 文件中提取注释并输出为 JSON 格式                                    | 🈚️     |
+| [pigo](https://github.com/smallnest/pigo)                    | pigo                         | 使用 Go 复刻的 pi AI 编码智能体，支持无头脚本模式与交互式 REPL                      | ❌       |
 | [PixaiTaggerOnnxGui](https://github.com/wai55555/PixaiTaggerOnnxGui) | pixai-tagger-onnx-gui        | 基于 Pixai Tagger ONNX 的本地图像自动打 Danbooru 标签 GUI 工具 | ✔       |
 | [Plain Craft Launcher 2](https://github.com/Hex-Dragon/PCL2) | pcl2                         | Minecraft 启动器：超快下载速度，支持 Mod/整合包安装与高度自定义界面                    | ✔       |
 | [Plain Craft Launcher 2 (Community Edition)](https://pcl-community.github.io/PCL2-CE-Web/) | pcl2-ce                      | Minecraft 启动器：由社区强力驱动的 PCL 二次开发版                             | ✔       |
