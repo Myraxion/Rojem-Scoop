@@ -52,6 +52,7 @@ scoop install rojem/<manifest>
 | [BlueGauge](https://github.com/iKineticate/BlueGauge)        | bluegauge                    | 轻松查看蓝牙设备电池电量的轻便托盘工具                       | ✔       |
 | [BossKey](https://gitee.com/qiubin200236/boss-key)          | boss-key                     | 基于 C# 开发的老板键软件，支持按键/鼠标快捷键隐藏指定窗口与进程 | ✔       |
 | [Browser Tamer](https://github.com/aloneguid/bt)             | browser-tamer                | 一款支持自动检测浏览器、代理规则与脚本配置的 Windows 浏览器代理路由工具 | ❌       |
+| [BrowserSkill](https://github.com/Tencent/BrowserSkill)      | browserskill                 | 让 AI 智能体在不打断你工作的前提下操作你当前已登录的真实浏览器的 CLI 与扩展工具                 | ✔       |
 | [CaesiumCLT](https://saerasoft.com/caesiumclt/)              | caesium-clt                  | Caesium命令行工具 - 有损/无损图像压缩工具                    | 🈚️       |
 | [CBconvert](https://github.com/gen2brain/cbconvert)          | cbconvert                    | 漫画格式转换与重采样工具，支持 CBR、CBZ、PDF 等多种格式转换与调整 (标准版) | 🈚️       |
 | [CBconvert WinUI](https://github.com/gen2brain/cbconvert)    | cbconvert-winui              | 漫画格式转换与重采样工具，支持 CBR、CBZ、PDF 等多种格式转换与调整 (WinUI 现代版) | 🈚️       |
