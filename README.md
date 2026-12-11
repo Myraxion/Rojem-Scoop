@@ -158,6 +158,7 @@ scoop install rojem/<manifest>
 | [Spotifast](https://spotifast.rocks/)                        | spotifast                    | 基于 Rust 构建的轻量级原生 Spotify 桌面客户端                               | ❌       |
 | [Steam Account Switcher](https://github.com/danielchalmers/SteamAccountSwitcher) | steam-account-switcher       | 从系统托盘快速切换多个 Steam 账号                                         | ❌       |
 | [Stelliberty](https://github.com/Kindness-Kismet/Stellibert) | stelliberty                  | 现代化 [Mihomo](https://github.com/MetaCubeX/mihomo) 客户端  | ✔       |
+| [Strata](https://github.com/Niko1221/Strata)                 | strata                       | 本地大语言模型推理引擎与桌面端，支持消费级硬件一键运行                                  | ✔       |
 | [SuperMemo Toolkit](https://github.com/Zacharia2/SuperMemo-Toolkit) | supermemo-toolkit            | SuperMemo 增强工具箱（CLI/GUI），支持 EPUB 转换、Latex 渲染、sm2anki 及 AutoTTS | ❌       |
 | [Switcheroo](https://github.com/coezbek/switcheroo)          | switcheroo                   | Windows 窗口切换器，通过快速键入过滤替代 Alt+Tab                             | ✔       |
 | [TaskForge](https://taskforge.md/)                           | taskforge                    | 面向 Markdown 与 Obsidian 库的任务与笔记管理 CLI 及 MCP 服务                | 🈚️     |
