@@ -96,6 +96,7 @@ scoop install rojem/<manifest>
 | [Herdr Core](https://herdr.dev/core/)                        | herdr-core                   | 用于编码代理的持久化终端运行时                                              | ❌       |
 | [HiddenWindow](https://github.maziyang.top)                  | hiddenwindow                 | 一款为 Windows 打造的开源窗口编排工具，支持将窗口吸附隐藏至屏幕边缘并自然唤回                  | ❌       |
 | [HideTaskbar](https://github.com/sinjs/HideTaskbar)          | hidetaskbar                  | 极简的 Windows 任务栏完全隐藏工具                                        | 🈚️     |
+| [HotkeyP](https://sourceforge.net/projects/hotkeyp/)         | hotkeyp                      | 轻量级全局快捷键与系统命令工具，支持键盘、鼠标、手柄及遥控器触发各类操作。                        | ❌       |
 | [HustWebAuth](https://github.com/a76yyyy/HustWebAuth)        | hustwebauth                  | 锐捷校园网 Web 认证命令行工具                                | 🈚️       |
 | [Iceweasel](https://sourceforge.net/projects/libportable/)   | iceweasel                    | 便携版Firefox                                                | ✔       |
 | [Imagine](https://www.nyam.pe.kr/dev/imagine/)               | imagine                      | 快速、紧凑的图像和动画查看器。可以作为独立应用程序使用，也可以作为 [Total Commander](https://www.ghisler.com/) 的 Lister 插件集成 | ✔       |
