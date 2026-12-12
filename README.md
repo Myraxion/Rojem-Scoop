@@ -126,6 +126,7 @@ scoop install rojem/<manifest>
 | [MouseKeyShow](https://github.com/sjhmaster/MouseKeyShow)    | mousekeyshow                 | 轻量级高性能 Windows 屏幕按键与鼠标动作实时可视化工具                              | ❌       |
 | [Neokikoeru](https://github.com/vscodev/neokikoeru)          | neokikoeru                   | 基于云存储的 DLsite 音声作品管理和媒体播放软件               | ❌       |
 | [Netcatty](https://netcatty.app/)                            | netcatty                     | 基于 Electron、React 和 xterm.js 构建的现代化 SSH 工作空间                 | ✔       |
+| [Octans](https://github.com/s0ng1v/Octans)                   | octans                       | 轻量级外设电量托盘监控工具，支持 2.4G 与蓝牙鼠标、键盘、耳机及手柄等百余品牌设备。                 | ❌       |
 | [oh-my-webbridge](https://oh-my-webbridge.github.io)         | oh-my-webbridge              | 通过本地守护进程与浏览器扩展让智能体操作你正在使用的 Chrome 或 Firefox                  | ✔       |
 | [OliveTin](https://www.olivetin.app/)                        | olivetin                     | OliveTin 提供通过网络界面安全且简单地访问预定义的 shell 命令。 | ✔       |
 | [Open Internet Explorer](https://github.com/AigioL/OpenInternetExplorer) | open-internet-explorer       | 在 Windows 11 中打开 Internet Explorer                       | 🈚️       |
