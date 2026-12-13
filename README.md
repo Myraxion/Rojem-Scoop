@@ -76,6 +76,7 @@ scoop install rojem/<manifest>
 | [Dion](https://github.com/Myraxion/dion)                     | dion                         | 轻量高效的 UTF-8 descript.ion 注释管理命令行工具                           | 🈚️     |
 | [Discord](https://portapps.io/app/discord-portable/)         | discord                      | 便携版Discord客户端，并持久化[BetterDiscord](https://mwittrien.github.io/)插件 | ✔       |
 | [DMMGamePlayerFastLauncher](https://github.com/fa0311/DMMGamePlayerFastLauncher) | dmm-game-player-fast-launcher | DMM Game Player 高速启动器                                        | ✔       |
+| [DriverStore Explorer](https://github.com/lostindark/DriverStoreExplorer) | driver-store-explorer        | Windows 驱动存储管理工具，支持查看、导出及删除第三方驱动包                            | ✔       |
 | [echotrace](https://github.com/ycccccccy/echotrace)          | echotrace                    | 一个本地、安全的[微信](https://weixin.qq.com/)聊天记录导出、分析与年度报告生成工具 | ✔       |
 | [Eclipse Temurin 21](https://adoptium.net)                   | temurin21-jdk                | Eclipse Adoptium 提供的 OpenJDK 21 LTS 构建版本（已移除环境变量与 PATH 设置，避免影响系统全局环境） | 🈚️     |
 | [Ekko Studio](https://github.com/EKKOLearnAI/ekko-studio)    | ekko-studio                  | 本地优先的多智能体协作工作台与客户端                                           | ❌       |
