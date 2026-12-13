@@ -9,7 +9,11 @@
             "hash": "7dedfa3a8269645922157e73ded91be4b1d75833297234c157538c2cde7f8070"
         }
     },
-    "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\`$*\" -Force -Recurse -ErrorAction SilentlyContinue",
+    "pre_install": [
+        "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\`$*\" -Force -Recurse -ErrorAction SilentlyContinue",
+        "New-Item -ItemType Directory -Path \"$dir\\libreoffice\" -Force | Out-Null",
+        "Move-Item \"$dir\\program\", \"$dir\\share\", \"$dir\\presets\" -Destination \"$dir\\libreoffice\" -Force"
+    ],
     "shortcuts": [
         [
             "ely-doc.exe",
