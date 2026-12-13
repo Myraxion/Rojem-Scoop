@@ -107,6 +107,7 @@ scoop install rojem/<manifest>
 | [Immich-Go GUI](https://github.com/shitan198u/immich-go-gui) | immich-go-gui                | Immich-Go GUI 是一个用于将照片和视频上传、迁移和备份到 Immich 的跨平台桌面应用程序。 | ❌       |
 | [JADX MCP Server](https://github.com/zinja-coder/jadx-mcp-server) | jadx-mcp-server              | 连接 JADX AI MCP 插件的 Python MCP 服务端                            | ✔       |
 | [Keep-Screen-WIN](https://github.com/Kindness-Kismet/Keep-Screen-WIN) | keep-screen                  | 一个极简的保持 Windows 屏幕常亮的小工具                      | 🈚️       |
+| [Kelpie](https://github.com/XiaoYouChR/Kelpie)               | kelpie                       | Go 编写的高速 eD2k 下载引擎进程                                         | 🈚️     |
 | [Keymap](https://github.com/cataerogong/keymap)             | keymap                       | 快捷键可视化与记录工具，支持托盘全局热键唤起                 | ✔       |
 | [KeywordGacha](https://github.com/neavo/KeywordGacha)        | keywordgacha                 | 使用 AI 能力一键分析 小说、游戏、字幕 等文本内容并生成术语表的次世代翻译辅助工具 | ✔       |
 | [Kindle Mate 2](https://github.com/lzcapp/KindleMate2)       | kindlemate2                  | Kindle 标注、笔记与生词本管理工具                                         | ✔       |
