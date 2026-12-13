@@ -13,6 +13,7 @@
             "hash": "cd04b6d8a5ec4d975ba7dfcdf880058cf8d5353ae2ce00020fbe8fa775090fec"
         }
     },
+    "bin": "bin\\ghd.exe",
     "shortcuts": [
         [
             "Ghost-Downloader-3.exe",
