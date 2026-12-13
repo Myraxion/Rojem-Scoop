@@ -78,6 +78,7 @@ scoop install rojem/<manifest>
 | [echotrace](https://github.com/ycccccccy/echotrace)          | echotrace                    | 一个本地、安全的[微信](https://weixin.qq.com/)聊天记录导出、分析与年度报告生成工具 | ✔       |
 | [Eclipse Temurin 21](https://adoptium.net)                   | temurin21-jdk                | Eclipse Adoptium 提供的 OpenJDK 21 LTS 构建版本（已移除环境变量与 PATH 设置，避免影响系统全局环境） | 🈚️     |
 | [Ekko Studio](https://github.com/EKKOLearnAI/ekko-studio)    | ekko-studio                  | 本地优先的多智能体协作工作台与客户端                                           | ❌       |
+| [ElyOffice](https://office.elygpui.com)                      | ely-office                   | 集成文档、表格、演示、PDF、邮件、Git 与笔记的离线优先桌面办公套件                         | ✔       |
 | [embyToLocalPlayer](https://github.com/kjtsune/embyToLocalPlayer) | emby-to-local-player        | Emby/Jellyfin/Plex 调用外部本地播放器并回传播放记录的服务脚本，需安装 Python，并在配置文件中设置播放器路径与播放器选择 | ✔       |
 | [EPUB Metadata Editor](https://github.com/benchen71/epub-metadata-editor) | epub-metadata-editor         | 编辑 EPUB 电子书元数据的图形化工具 | ❌       |
 | [ExHyperV](https://github.com/Justsenger/ExHyperV)           | exhyperv                     | 一款提供高级HyperV虚拟机功能的图形用户界面软件，例如DDA和GPU-PV。 | ✔       |
