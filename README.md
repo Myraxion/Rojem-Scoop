@@ -90,6 +90,7 @@ scoop install rojem/<manifest>
 | [Foliole](https://foliole.app)                               | foliole                      | 支持 FSRS 与本地优先的开源渐进式阅读工作空间                                    | ❌       |
 | [fuck-xxxmoe](https://github.com/chenaive/fuck-xxxmoe)       | fuck-xxxmoe                  | 提取 xxx.moe 系漫画网站 EPUB 文件中的图片，并按实际阅读顺序排序 | 🈚️       |
 | [Gemini](https://gemini.google/desktop/)                     | gemini-desktop               | Google 官方推出的 Gemini 桌面客户端                                    | ❌       |
+| [Ghost Downloader](https://gd.xychr.com/)                    | ghost-downloader-3           | 跨平台多线程高速下载器，支持多协议、插件扩展与浏览器接管                                 | ✔       |
 | [Goldberg Steam Emulator (Fork)](https://github.com/Detanup01/gbe_fork) | goldberg-steam-emulator      | Goldberg Steam 模拟器分支（gbe_fork / gbe-fork），支持无需 Steam 的局域网联机与游戏模拟 | ❌       |
 | [GPUSwitch](https://github.com/JasonHu051219/GPUSwitch)      | gpuswitch                    | GPUSwitch (GPUS) - Windows 显卡切换程序。是一款为 Windows 10/11 用户设计的轻量级显卡首选项管理工具。通过“进程监听 + 动态重启”的技术方案，解决了双显卡笔记本电脑显卡切换繁琐的痛点。 | 🈚️       |
 | [GoogleTranslate_IPFinder](https://github.com/GoodCoder666/GoogleTranslate_IPFinder) | google-translate-ipfinder    | 谷歌翻译 API 服务器的 IP 扫描、测速工具                      | ❌       |
