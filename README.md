@@ -180,6 +180,7 @@ scoop install rojem/<manifest>
 | [tree++](https://github.com/Water-Run/treepp)                | treepp                       | Rust 编写的增强版 Windows tree 目录树查看工具                             | 🈚️     |
 | [Tremotesf 2](https://github.com/equeim/tremotesf2)          | tremotesf                    | Bittorrent 客户端 [Transmission](https://transmissionbt.com/) 的GUI | ❌       |
 | [uLister](https://github.com/evgen0xb/uLister)               | ulister                      | Total Commander Lister plugin,uLister is a powerful document viewer which can open more than 500 file formats. | 🈚️       |
+| [Usque](https://github.com/GeorgeXie2333/usque-app)          | usque-app                    | 非官方 Cloudflare WARP MASQUE 客户端，支持系统 VPN 及 SOCKS5/HTTP 代理与链式代理 | ❌       |
 | [Viap](https://github.com/Chunyu33/viap)                     | viap                         | Windows 应用程序管理与数据迁移工具                                        | ✔       |
 | [Wanxiang Tools](https://github.com/amzxyz/RIME-LMDG)        | wanxiang-tools               | 万象词库、刷拼音、辅助码与方案在线更新 GUI 桌面端工具                                | ❌       |
 | [WhoShitsonMyC](https://github.com/Kami958/WhoShitsonMyC)     | whoshitsonmyc                | 磁盘空间变化对比轻量小工具                                   | ❌       |
