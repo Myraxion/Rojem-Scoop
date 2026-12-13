@@ -121,6 +121,7 @@ scoop install rojem/<manifest>
 | [LinguaGacha](https://github.com/neavo/LinguaGacha)          | linguagacha                  | 使用 AI 能力一键翻译 小说、游戏、字幕 等文本内容的次世代文本翻译器 | ✔       |
 | [locale-remulator](https://github.com/InWILL/Locale_Remulator) | locale-remulator             | 系统区域和语言模拟器                                         | ✔       |
 | [LottieViewConvert](https://github.com/SwaggyMacro/LottieViewConvert) | lottieviewconvert            | Telegram 贴纸、Discord 贴纸与 Lottie 动画查看与格式转换工具                   | ❌       |
+| [MailX](https://mailxapp.com)                                | mailx                        | 本地优先的 AI 原生邮件客户端                                             | ✔       |
 | [Manga Manager](https://github.com/MangaManagerORG/Manga-Manager) | manga-manager                | 漫画与漫画库一站式管理工具，支持元数据刮削与封面编辑                                   | ❌       |
 | [Max Auto Clicker](https://maxautoclicker.blogspot.com)      | maxautoclicker               | 极速且易于使用的鼠标自动点击器                                              | ❌       |
 | [Memospot](https://github.com/memospot/memospot)             | memospot                     | [Memos](https://usememos.com/) 的独立桌面版本，可本地运行Memos，也可以连接到远程 Memos 服务器 | ❌       |
