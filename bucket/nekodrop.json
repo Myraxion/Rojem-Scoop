@@ -18,6 +18,8 @@
         ]
     ],
     "post_install": [
+        "$savedModules = Join-Path $env:TEMP 'nekodrop-modules.json'",
+        "if (Test-Path $savedModules) { Move-Item $savedModules (Join-Path $dir 'modules.json') -Force }",
         "$isAdmin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)",
         "if ($isAdmin) {",
         "    $stage = Join-Path $env:TEMP \"nekodrop-stage-$PID\"",
@@ -32,12 +34,15 @@
         "}"
     ],
     "pre_uninstall": [
+        "if ($cmd -eq 'update' -and (Test-Path (Join-Path $dir 'modules.json'))) {",
+        "    Copy-Item (Join-Path $dir 'modules.json') (Join-Path $env:TEMP 'nekodrop-modules.json') -Force",
+        "}",
         "$isAdmin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)",
         "if ($isAdmin) {",
         "    if (Get-Service 'NekoDropService' -ErrorAction SilentlyContinue) {",
         "        Stop-Service 'NekoDropService' -Force -ErrorAction SilentlyContinue",
         "    }",
-        "    Get-Process 'nekodrop', 'nekodrop-airdrop', 'nekodrop-radio*', 'awdld' -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue",
+        "    Get-Process 'nekodrop*', 'awdld' -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue",
         "    $svcExe = Join-Path $dir 'nekodrop-service-rs.exe'",
         "    if (Test-Path $svcExe) { & $svcExe --give-back }",
         "    if ($cmd -eq 'uninstall' -and (Get-Service 'NekoDropService' -ErrorAction SilentlyContinue)) {",
