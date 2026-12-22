@@ -200,6 +200,7 @@ scoop install rojem/<manifest>
 | [Zed i18n](https://github.com/LI-NA/zed-i18n)                | zed-i18n                     | Zed 编辑器开源多语言汉化版本                                             | ❌       |
 | [丹青日志 LogLens](https://github.com/14uncle/danqing-log)       | danqing-log                  | Windows 大文件日志与 JSONL 查看分析器                                   | ❌       |
 | [果核看图](https://pic.ghxi.com)                                 | guoheview                    | 轻量高速的 Windows 看图软件                                           | ✔       |
+| [研习室](https://chnragdoll.github.io/yanxishi/)                | yanxishi                     | 考研真题练习、红宝书查词、批注与间隔复习桌面工具（轻量版）                               | ❌       |
 
 > **Persist 列说明**：`✔` = Scoop 可管理持久化数据；`❌` = 有持久化数据但 Scoop 无法管理（如存于 `AppData\Roaming`）；`🈚️` = 应用无需要持久化的数据。
 
