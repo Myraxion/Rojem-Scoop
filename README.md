@@ -154,6 +154,7 @@ scoop install rojem/<manifest>
 | [pyTranscriber](https://pytranscriber.github.io/)            | pytranscriber                | 通过友好的图形用户界面，为音频/视频文件自动生成转录/字幕     | ❌       |
 | [Quire](https://bjarneo.github.io/quire/)                    | quire                        | 基于 Markdown 文件夹的简洁本地笔记编辑器与 MCP 服务端                           | ❌       |
 | [Reader](https://github.com/binbyu/Reader)                   | reader                       | 小巧开源的 Win32 本地与在线小说/电子书阅读器                                   | ✔       |
+| [Reeden](https://reeden.app/)                                | reeden                       | 跨平台本地电子书阅读器，支持 EPUB、MOBI、AZW3、PDF、TXT 与漫画等格式                 | ❌       |
 | [Rime Wanxiang Update Tools (PowerShell)](https://github.com/rimeinn/rime-wanxiang-update-tools) | rime-wanxiang-update-ps1     | Rime 输入法万象方案、词库、模型自动更新 PowerShell 脚本                                     | 🈚️     |
 | [Rime Wanxiang Update Tools (Python)](https://github.com/rimeinn/rime-wanxiang-update-tools) | rime-wanxiang-update-py      | Rime 输入法万象方案、词库、模型自动更新 Python 脚本                             | ✔       |
 | [rScoop](https://github.com/AmarBego/Rscoop)                 | rscoop                       | A modern, efficient desktop GUI for Scoop, search, install, update and manage Windows packages without touching the terminal. | 🈚️       |
