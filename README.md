@@ -198,6 +198,7 @@ scoop install rojem/<manifest>
 | [XiaoYao_QuickJump](https://github.com/lch319/XiaoYao_QuickJump) | xiaoyao-quickjump            | 在打开或保存对话框中，快速跳转到当前 资源管理器/TC/DO/XY/Q-Dir中打开的文件夹路径 | ✔       |
 | [YueYuan](https://github.com/hiforrest/yueyuan)              | yueyuan                      | 基于霞鹜 975 圆与 Dongle 制作的开源中文字体修改版                              | 🈚️     |
 | [Zed i18n](https://github.com/LI-NA/zed-i18n)                | zed-i18n                     | Zed 编辑器开源多语言汉化版本                                             | ❌       |
+| [zlib-cli](https://github.com/heartleo/zlib)                 | zlib-cli                     | 面向用户与 AI 智能体的 Z-Library 命令行工具，支持检索、下载、Web UI、Kindle 与微信读书推送  | ✔       |
 | [丹青日志 LogLens](https://github.com/14uncle/danqing-log)       | danqing-log                  | Windows 大文件日志与 JSONL 查看分析器                                   | ❌       |
 | [果核看图](https://pic.ghxi.com)                                 | guoheview                    | 轻量高速的 Windows 看图软件                                           | ✔       |
 | [研习室](https://chnragdoll.github.io/yanxishi/)                | yanxishi                     | 考研真题练习、红宝书查词、批注与间隔复习桌面工具（轻量版）                               | ❌       |
