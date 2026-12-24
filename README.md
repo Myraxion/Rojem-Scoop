@@ -158,6 +158,7 @@ scoop install rojem/<manifest>
 | [Rime Wanxiang Update Tools (PowerShell)](https://github.com/rimeinn/rime-wanxiang-update-tools) | rime-wanxiang-update-ps1     | Rime 输入法万象方案、词库、模型自动更新 PowerShell 脚本                                     | 🈚️     |
 | [Rime Wanxiang Update Tools (Python)](https://github.com/rimeinn/rime-wanxiang-update-tools) | rime-wanxiang-update-py      | Rime 输入法万象方案、词库、模型自动更新 Python 脚本                             | ✔       |
 | [rScoop](https://github.com/AmarBego/Rscoop)                 | rscoop                       | A modern, efficient desktop GUI for Scoop, search, install, update and manage Windows packages without touching the terminal. | 🈚️       |
+| [RustWTM](https://rustwtm.com)                               | rustwtm                      | 使用 Rust 编写的 Windows 任务管理器与资源调控工具，支持进程监控、资源配额管理与 CLI 控制       | ❌       |
 | [RustyStar](https://github.com/RustyStarX/RustyStar)         | rustystar                    | 基于 Rust 编写的 EnergyStar 替代品，利用 Windows 11 EcoQoS 特性优化后台能耗     | ❌       |
 | [scoop-search-multisource](https://github.com/plicit/scoop-search-multisource) | scoop-search-multisource     | 默认情况下搜索本地Scoop活动存储桶和远程 Rasa HTML scoop目录  | ❌       |
 | [Send Windows Key](https://www.sordum.org/12894/)            | send-windows-key             | 通过命令行发送Windows按键                                    | 🈚️       |
