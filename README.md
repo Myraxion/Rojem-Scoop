@@ -186,6 +186,7 @@ scoop install rojem/<manifest>
 | [uLister](https://github.com/evgen0xb/uLister)               | ulister                      | Total Commander Lister plugin,uLister is a powerful document viewer which can open more than 500 file formats. | 🈚️       |
 | [Usque](https://github.com/GeorgeXie2333/usque-app)          | usque-app                    | 非官方 Cloudflare WARP MASQUE 客户端，支持系统 VPN 及 SOCKS5/HTTP 代理与链式代理 | ❌       |
 | [Viap](https://github.com/Chunyu33/viap)                     | viap                         | Windows 应用程序管理与数据迁移工具                                        | ✔       |
+| [ViewRS](https://github.com/pandaJS404/ViewRS)               | viewrs                       | 基于 Rust + GPUI 的极简 GPU 加速图片查看器                               | ❌       |
 | [Wanxiang Tools](https://github.com/amzxyz/RIME-LMDG)        | wanxiang-tools               | 万象词库、刷拼音、辅助码与方案在线更新 GUI 桌面端工具                                | ❌       |
 | [WhoShitsonMyC](https://github.com/Kami958/WhoShitsonMyC)     | whoshitsonmyc                | 磁盘空间变化对比轻量小工具                                   | ❌       |
 | [Win11Debloat](https://github.com/Raphire/Win11Debloat)      | win11debloat                 | 轻量易用的 Windows 10/11 预装软件卸载、遥测禁用与系统深度精简优化工具                   | ✔       |
