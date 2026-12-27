@@ -37,18 +37,18 @@ scoop install rojem/<manifest>
 | [7-Zip Zstandard](https://mcmilk.de/projects/7-Zip-zstd/)    | 7zip-zstd                    | 一款基于 [7-Zip](https://www.7-zip.org/) 的多格式归档工具，在保持高压缩比的同时，增加了对 Zstandard、Brotli、LZ4、LZ5、Lizard 和 Fast-LZMA2 等现代压缩编解码器的支持 | ✔       |
 | [7-zip-zstd Codecs](https://github.com/mcmilk/7-Zip-zstd)    | 7zip-zstd-codecs             | 为`main` [7-Zip](https://www.7-zip.org/) 添加附加编解码器，包括`Zstandard`、`Brotli`、`Lz4`、`Lz5`和`Lizard` | 🈚️       |
 | [7-Zip-zstd TotalCmd](https://github.com/mcmilk/7-Zip-zstd)  | 7zip-zstd-totalcmd           | 替换 [Total Commander](https://www.ghisler.com/) 的`tc7z.dll` ，支持 [7-Zip](https://www.7-zip.org/) 的Zstandard（`Zstd`、`Brotli`、`Lz4`、`Lz5`、`Lizard`）格式 | 🈚️       |
-| [AF Media Bar](https://github.com/Fervent-Tempo/AF-Media-Bar) | af-media-bar                 | Windows 10/11 桌面媒体控制与轻度美化工具                                  | ❌       |
+| [AF Media Bar](https://github.com/af-desktop/AF-Media-Bar) | af-media-bar                 | Windows 10/11 桌面媒体控制与轻度美化工具                                  | ❌       |
 | [agent-purge](https://github.com/ZiChuanLan/agent-purge)     | agent-purge                  | 本地提示词与人设编排控制台，为 Codex、Claude Code、OpenCode 等多个 coding agent 提供统一的人设管理与切换入口 | ✔       |
 | [Ahk2Exe](https://github.com/AutoHotkey/Ahk2Exe/releases)    | ahk2exe                      | 官方的 [AutoHotkey](https://www.autohotkey.com/) 脚本编译器  | 🈚️       |
 | [Apollo Profile Manager](https://github.com/ClassicOldSong/ApolloProfileManager) | apollo-profile-manager       | 管理和自动交换 [Apollo](https://github.com/ClassicOldSong/Apollo)不同客户端之间的游戏配置文件、存档文件、模组集和其他用户数据的工具 | ✔       |
 | [apprise-go](https://github.com/unraid/apprise-go)           | apprise-go                   | Apprise 的 Go 语言移植版，单文件命令行推送通知工具，支持 100+ 通知服务                 | ✔       |
-| [AstraGram](https://github.com/Kindness-Kismet/AstraGram-Desktop) | astragram                    | 基于 Telegram Desktop / AyuGram 的增强客户端，支持卡片式现代 UI 与自定义设置       | ✔       |
+| [AstraGram](https://github.com/Kindness-Net/AstraGram-Desktop) | astragram                    | 基于 Telegram Desktop / AyuGram 的增强客户端，支持卡片式现代 UI 与自定义设置       | ✔       |
 | [AutoHotkey_H](https://github.com/thqby/AutoHotkey_H)        | autohotkey-h                 | 一个具有多线程等附加功能的[AHK V2](https://www.autohotkey.com/v2/)分支 | 🈚️       |
 | [AutoHotkey v1](https://www.autohotkey.com)                  | autohotkey1                  | [AHK v1](https://www.autohotkey.com/download/1.1/)版，与`main`中的AHK共存 | 🈚️       |
 | [AvPlay](https://javrocket.top/)                             | avplay                       | 一款美观优雅的跨平台 JAV 播放器应用                                         | ❌       |
 | [Azul Zulu 25](https://www.azul.com/products/zulu-community/) | zulu25-jdk                   | Azul 官方认证的 OpenJDK 25 构建版本（已移除环境变量与 PATH 设置，避免影响系统全局环境）      | 🈚️     |
 | [Bento Slides](https://bento.page)                           | bento                        | 单文件 HTML 离线演示文稿编辑器，文件即软件                                     | 🈚️     |
-| [BilibiliHistoryFetcher](https://github.com/LifeArchiveProject/BilibiliHistoryFetcher) | bilibili-history-fetcher     | 获取b站历史记录，一键下载用户所有的视频，动态，收藏夹，找回14天内b站在屏幕上显示过的图片，生成详细的年度总结，自动化任务 | ✔       |
+| [BilibiliHistoryFetcher](https://github.com/LifeArchiveProject/HistoryHub) | bilibili-history-fetcher     | 获取b站历史记录，一键下载用户所有的视频，动态，收藏夹，找回14天内b站在屏幕上显示过的图片，生成详细的年度总结，自动化任务 | ✔       |
 | [BiliHistoryFrontend](https://github.com/LifeArchiveProject/BiliHistoryFrontend) | bilibili-history-frontend    | 基于 Vue 3 开发的 B 站历史记录分析工具的前端项目，为用户提供丰富的 B 站观看历史数据分析功能。 | ❌       |
 | [BingWallpaper](https://github.com/jadepeng/bing-wallpaper)  | bing-wallpaper               | Bing每日壁纸，自动获取Bing的精美图片设置为壁纸，并且支持随机切换历史壁纸，查看壁纸故事 | ✔       |
 | [BlueGauge](https://github.com/iKineticate/BlueGauge)        | bluegauge                    | 轻松查看蓝牙设备电池电量的轻便托盘工具                       | ✔       |
@@ -103,6 +103,7 @@ scoop install rojem/<manifest>
 | [HotkeyP](https://sourceforge.net/projects/hotkeyp/)         | hotkeyp                      | 轻量级全局快捷键与系统命令工具，支持键盘、鼠标、手柄及遥控器触发各类操作。                        | ❌       |
 | [HustWebAuth](https://github.com/a76yyyy/HustWebAuth)        | hustwebauth                  | 锐捷校园网 Web 认证命令行工具                                | 🈚️       |
 | [Iceweasel](https://sourceforge.net/projects/libportable/)   | iceweasel                    | 便携版Firefox                                                | ✔       |
+| [ImageTaggerGUI](https://github.com/wai55555/ImageTaggerGUI) | image-tagger-gui             | 基于 Pixai Tagger ONNX 的本地图像自动打 Danbooru 标签 GUI 工具             | ✔       |
 | [Imagine](https://www.nyam.pe.kr/dev/imagine/)               | imagine                      | 快速、紧凑的图像和动画查看器。可以作为独立应用程序使用，也可以作为 [Total Commander](https://www.ghisler.com/) 的 Lister 插件集成 | ✔       |
 | [ImeSavior](https://github.com/cs0tony/ime-savior)           | ime-savior                   | Windows 11 第三方输入法救星，启动后自动触发触摸键盘以修复输入法首字母英文 Bug | 🈚️       |
 | [imgbrd-grabber](https://www.bionus.org/imgbrd-grabber/)     | imgbrd-grabber               | 支持强大文件名定制功能的图像板（Imageboard/Booru）批量下载工具 | ✔       |
@@ -142,8 +143,7 @@ scoop install rojem/<manifest>
 | [pdfannots2json](https://github.com/mgmeyers/pdfannots2json) | pdfannots2json               | 从 PDF 文件中提取注释并输出为 JSON 格式                                    | 🈚️     |
 | [PeripheralBatteryMonitor](https://github.com/o0Zz/PeripheralBatteryMonitor) | peripheral-battery-monitor   | 在系统托盘中显示所有已连接无线外设电量的工具。                                      | ❌       |
 | [pigo](https://github.com/smallnest/pigo)                    | pigo                         | 使用 Go 复刻的 pi AI 编码智能体，支持无头脚本模式与交互式 REPL                      | ❌       |
-| [PixaiTaggerOnnxGui](https://github.com/wai55555/PixaiTaggerOnnxGui) | pixai-tagger-onnx-gui        | 基于 Pixai Tagger ONNX 的本地图像自动打 Danbooru 标签 GUI 工具 | ✔       |
-| [Plain Craft Launcher 2](https://github.com/Hex-Dragon/PCL2) | pcl2                         | Minecraft 启动器：超快下载速度，支持 Mod/整合包安装与高度自定义界面                    | ✔       |
+| [Plain Craft Launcher 2](https://github.com/Meloong-Git/PCL) | pcl2                         | Minecraft 启动器：超快下载速度，支持 Mod/整合包安装与高度自定义界面                    | ✔       |
 | [Plain Craft Launcher 2 (Community Edition)](https://pcl-community.github.io/PCL2-CE-Web/) | pcl2-ce                      | Minecraft 启动器：由社区强力驱动的 PCL 二次开发版                             | ✔       |
 | [Pomotroid](https://github.com/splode/pomotroid)             | pomotroid                    | 简单易用的番茄钟计时器                                       | ❌       |
 | [PopDrop](https://github.com/hiforrest/PopDrop)              | popdrop                      | 按快捷键呼出置顶文件面板，集中查看、打开和拖放多个目录中的最新文件                            | ✔       |
@@ -186,7 +186,7 @@ scoop install rojem/<manifest>
 | [Usque](https://github.com/GeorgeXie2333/usque-app)          | usque-app                    | 非官方 Cloudflare WARP MASQUE 客户端，支持系统 VPN 及 SOCKS5/HTTP 代理与链式代理 | ❌       |
 | [Viap](https://github.com/Chunyu33/viap)                     | viap                         | Windows 应用程序管理与数据迁移工具                                        | ✔       |
 | [ViewRS](https://github.com/pandaJS404/ViewRS)               | viewrs                       | 基于 Rust + GPUI 的极简 GPU 加速图片查看器                               | ❌       |
-| [Wanxiang Tools](https://github.com/amzxyz/RIME-LMDG)        | wanxiang-tools               | 万象词库、刷拼音、辅助码与方案在线更新 GUI 桌面端工具                                | ❌       |
+| [Wanxiang Tools](https://github.com/amzxyz/rime-wanxiang-data)        | wanxiang-tools               | 万象词库、刷拼音、辅助码与方案在线更新 GUI 桌面端工具                                | ❌       |
 | [WhoShitsonMyC](https://github.com/Kami958/WhoShitsonMyC)     | whoshitsonmyc                | 磁盘空间变化对比轻量小工具                                   | ❌       |
 | [Win11Debloat](https://github.com/Raphire/Win11Debloat)      | win11debloat                 | 轻量易用的 Windows 10/11 预装软件卸载、遥测禁用与系统深度精简优化工具                   | ✔       |
 | [WinSizeX](https://winsizex.x2m.net/)                        | winsizex                     | Windows 窗口九宫格布局与置顶工具（支持托盘与命令行）                               | ✔       |
