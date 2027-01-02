@@ -97,6 +97,7 @@ scoop install rojem/<manifest>
 | [GPUSwitch](https://github.com/JasonHu051219/GPUSwitch)      | gpuswitch                    | GPUSwitch (GPUS) - Windows 显卡切换程序。是一款为 Windows 10/11 用户设计的轻量级显卡首选项管理工具。通过“进程监听 + 动态重启”的技术方案，解决了双显卡笔记本电脑显卡切换繁琐的痛点。 | 🈚️       |
 | [GoogleTranslate_IPFinder](https://github.com/GoodCoder666/GoogleTranslate_IPFinder) | google-translate-ipfinder    | 谷歌翻译 API 服务器的 IP 扫描、测速工具                      | ❌       |
 | [Handwrite Sim](https://github.com/bamboostrip/Handwriting-sim-rs) | handwrite-sim-rs             | 高性能手写体模拟器，将文本渲染为逼真手写图片                                       | ✔       |
+| [Herdr App](https://herdr.dev)                               | herdr-app                    | 面向终端与 AI 编码代理的桌面端应用                                          | ✔       |
 | [Herdr Auto Title](https://github.com/kryptamine/herdr-auto-title) | herdr-auto-title             | 自动根据 Git 分支、进程与 AI 编程会话为 Herdr 标签页和窗格命名的工具                   | ❌       |
 | [Herdr Core](https://herdr.dev/core/)                        | herdr-core                   | 用于编码代理的持久化终端运行时                                              | ❌       |
 | [HiddenWindow](https://github.maziyang.top)                  | hiddenwindow                 | 一款为 Windows 打造的开源窗口编排工具，支持将窗口吸附隐藏至屏幕边缘并自然唤回                  | ❌       |
